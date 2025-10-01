@@ -1,0 +1,51 @@
+body{
+    background-color: rgb(214, 153, 255);
+}
+
+header{
+    text-align: center;
+    font-style: italic;
+    background-color: plum;
+    padding: 5px;
+}
+
+nav{
+    text-align: center;
+    background-color: rgb(196, 255, 255);
+    font-size: larger;
+    color: rgb(245, 157, 255);
+    font-weight: bold;
+}
+
+section{
+    width: 57.7%;
+    margin-top: 10px;
+    margin-left: 50px;
+    padding: 5px;
+    float: left;
+    font-style: italic;
+    background-color: rgb(223, 108, 252);
+    border: solid black 3px;
+}
+
+aside{
+    width: 40%;
+    margin-top: 10px;
+    margin-right: 50px;
+    padding: 5px;
+    float: right;
+    font-style: italic;
+    background-color: rgb(111, 180, 255);
+    border: solid black 3px;
+    width: 300px;
+    padding: 25px;
+} 
+
+footer{
+    clear: both;
+    position: relative;
+    top: 50px;
+    text-align: center;
+    color: rgb(166, 71, 255);
+}
+
